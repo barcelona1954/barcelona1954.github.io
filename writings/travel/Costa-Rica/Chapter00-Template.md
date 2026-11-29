@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <TITLE>
+title: SUPping with Crocodiles
 ---
 
 <div class="poem-card">
