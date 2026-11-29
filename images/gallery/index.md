@@ -21,14 +21,14 @@ Some individual drawings in my gallery also link directly to their available pri
 ## 2026 - New Work
 <section class="gallery-grid">
 
-<!-- Hand Crafted 41 -->
+<!-- Hand Crafted 42 -->
 <div class="gallery-item">
-  <a href="/images/ink-drawings/full/2026/2026-Drawings-041.jpg">
-    <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-039.jpg" alt="41 - Hand Crafted">
+  <a href="/images/ink-drawings/full/2026/2026-Drawings-042.jpg">
+    <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-042.jpg" alt="42 - Hand Crafted">
   </a>
-  <div class="gallery-caption">041 – Hand Crafted</div>
+  <div class="gallery-caption">042 – Hand Crafted</div>
   <div class="gallery-actions">
-    <a href="/images/ink-drawings/full/2026/2026-Drawings-041.jpg">View full</a>
+    <a href="/images/ink-drawings/full/2026/2026-Drawings-042.jpg">View full</a>
     <span class="gallery-sep">·</span>
     <a href="https://fineartamerica.com/featured/santa-and-elf-with-rocking-horse-alan-mcclellan.html?newartwork=true" 
    target="_blank" rel="noopener">Prints</a>
