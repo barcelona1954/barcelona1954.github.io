@@ -44,13 +44,17 @@ Would you or would you not do something that you would like to do (that is, some
 </p>
 <p>
 As usual, my friends came through:
-<br>
-One suggested waiting a month or two so we could live long enough to enjoy some of our Costa Rica experience. 
-<br>
-Another, with Peace Corps experience in Africa, said absolutely do not get in water with crocodiles. 
-<br>
-And finally, maybe the most thought-provoking response, someone asked if it would be a quick or a prolonged death?
 </p>
+<li>
+One suggested waiting a month or two so we could live long enough to enjoy some of our Costa Rica experience. 
+</li>
+<li>
+Another, with Peace Corps experience in Africa, said absolutely do not get in water with crocodiles.
+</li> 
+<li>
+And finally, maybe the most thought-provoking response, someone asked if it would be a quick or a prolonged death?
+</li>
+</ul>
 <p>
 With that, we came to the decision that there are definitely croc-free places in the world where we can paddleboard, and maybe we should just wait for that opportunity.  I apologized to our instructor and canceled our lesson. I felt slightly cowardly, but perfectly comfortable with our decision.   
 </p>  
