@@ -62,6 +62,18 @@ With that, we came to the decision that there are definitely croc-free places in
 
   </div>
 
+  
+</div>
+<div class="writing-art">
+  <img src="/images/photos/croc1.jpg"
+       alt="Crocodile captured in the river that runs through Venado.">
+
+  <p class="writing-art-caption">
+    A crocodile captured by local firefighters. The croc had allegedly been eating local dogs.  
+  </p>
+</div>
+
+
 <!--
 Placeholder for photo....
 
