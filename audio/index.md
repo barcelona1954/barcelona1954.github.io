@@ -82,7 +82,7 @@ Contact: pretzelvision@gmail.com
 </p>
 
 ## Recordings
-<!-- 
+
 <div class="recording-card">
 <img src="/images/audio/covers/300x300happyxmas.jpg" alt="Happy Xmas (War is Over)">
 
@@ -92,8 +92,6 @@ Contact: pretzelvision@gmail.com
     <a class="primary-button"    href="Singles/Happy-Xmas.mp3"    target="_blank" rel="noopener"> Listen to Happy Xmas (War is Over </a>
   </div>
 </div>
-
--->
 
 
 <div class="recording-card">
