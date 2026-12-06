@@ -23,9 +23,9 @@ I’d never lived quite so close to an ocean before, and I was already becoming 
 After consulting my tide chart app, we departed Casa Tica around 10:00 a.m., right at low tide. About twenty minutes later, we made it to the mouth of the estuary. We looked for the shallowest place to cross and waded in. Our feet squished into the sandy-muddy bottom. We only had to go about 30 or 40 yards, but each step was demanding, pulling a foot one after the other out of the mud. And then, as we neared the opposite shore, the water got deeper. Up to my chest and nearly Julie’s shoulders. We held hands as we trudged that last bit to the opposite shore.  
 </p>
 <p>
-After crossing to the north side of the estuary, we enjoyed a leisurely walk up the Pacific coast. We owned the shoreline and the view to the west. It was hot, so we occasionally stopped to cool down in a tide pool or a section of calm ocean. 
+After crossing to the north side of the estuary, we enjoyed a leisurely walk up the Pacific coast. We owned the shoreline and the view to the west. 
 </p>
-</div>
+
 <div class="writing-art">
   <img src="/images/photos/EasterWalk.jpg"
        alt="Alan walking to Playa Junquillal">
@@ -34,11 +34,11 @@ After crossing to the north side of the estuary, we enjoyed a leisurely walk up 
     Walking to Playa Junquillal. 
   </p>
 </div>
+
 <p>
-It took us about another 45 minutes to get to the turtle hatchery, which consisted of a covered, wire-fenced hut with information on the nesting program. Julie took some notes on the types of turtles this program supports. (She was a little disappointed about the time commitment required to participate, but because these programs are popular for tourists and international volunteers, they are often overly demanding to deter the casual helper.) The beach itself was peppered with families visiting for the holiday. We hydrated, rested on some benches along the beach, and casually greeted the occasional passerby. 
+It was hot, so we occasionally stopped to cool down in a tide pool or a section of calm ocean. It took us about another 45 minutes to get to the turtle hatchery, which consisted of a covered, wire-fenced hut with information on the nesting program. Julie took some notes on the types of turtles this program supports. (She was a little disappointed about the time commitment required to participate, but because these programs are popular for tourists and international volunteers, they are often overly demanding to deter the casual helper.) The beach itself was peppered with families visiting for the holiday. We hydrated, rested on some benches along the beach, and casually greeted the occasional passerby. 
 </p>
 
-</div>
 <div class="writing-art">
   <img src="/images/photos/turtle-hatchery.jpg"
        alt="Playa Junquillal Protected Turtle Hatchery">
@@ -52,7 +52,6 @@ It took us about another 45 minutes to get to the turtle hatchery, which consist
 We were a little anxious about getting back to the estuary and crossing before the tide turned around, so we headed back south, retracing our steps (and our periodic tide-pool stops). 
 </p>
 
-</div>
 <div class="writing-art">
   <img src="/images/photos/Julie-Tidepool.jpg"
        alt="Julie in tidepool">
