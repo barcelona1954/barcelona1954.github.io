@@ -11,8 +11,20 @@ title: Estuary Adventure
 
 <p>
 It was Easter Sunday. El domingo de Pasqua in Spanish, and the culmination of Semana Santa (holy week). The little dirt road in front of Casa Tica was lined with slow-moving traffic with weekend visitors coming to the seaside to picnic and celebrate the holiday. Neither Julie nor I are particularly religious, so on this day, we decided to take a long walk on the beach. Specifically, Julie wanted to hike to a protected turtle hatchery in nearby Playa Junquillal. From what we were told, the trip should be straightforward. Walk from Casa Tica to Playa Venado, a trek we were now familiar with. Cross the estuary  (the one we were afraid to stand-up paddleboard in). Head north along the shore until we reached Junquillal. All in all, we were told it should take about the same amount of time to walk as it would to drive to Junquillal on the circuitous and bumpy roads. 
-
 </p>
+
+<div class="writing-art">
+  <a href="/images/photos/Venado-Junquillal.jpg"
+     class="lightbox-link"
+     aria-label="Enlarge walking route">
+    <img src="/images/photos/Venado-Junquillal.jpg"
+         alt="Walking Route to Turtle Hatchery">
+  </a>
+  <p class="writing-art-caption">
+    Our Easter Sunday walking route from Casa Tica to the turtle hatchery at Playa Junquillal — nearly six miles round trip. Route approximate. Created with uMap. Map data © OpenStreetMap contributors.
+  </p>
+</div>
+
 <p>
 The lone trouble spot, we were warned, would be crossing the estuary. Not because of the crocs, but because of the powerful and changing tides. I’d already been in the estuary a few times and felt a current that could manhandle you. (On the flip side, when the tide is accommodating, people are always relaxing in the water – the estuary is actually the preferred place for the locals to cool off rather than the beach with its rough surf and ferocious rip tides.)  So, for our journey, we needed to do some planning to avoid the tidal surge in the estuary. 
 </p>
@@ -65,19 +77,5 @@ We were a little anxious about getting back to the estuary and crossing before t
 When we reached the estuary, we were happy to find it more accommodating than before. It was a couple of hours past low tide. We were surprised that the water was lower and much calmer than when we had first crossed it. Lesson to self that, at least for the estuary, low tide doesn’t necessarily mean calmest waters. We traversed it easily and walked the jungle path back to Casa Tica. In the end, we had a nice, nearly six-mile walk. We learned more about how to time this tricky trek. We spent the afternoon relaxing in the hammock, watching the Easter Sunday traffic and reflecting the tide pools and estuary adventure. Another good day in Costa Rica. Pura Vida.
 </p>
 
-
-<!--
-<div class="writing-art">
-  <a href="/images/photos/SJ-Ostional-Boat-Route.jpg"
-     class="lightbox-link"
-     aria-label="Enlarge boat route map">
-    <img src="/images/photos/SJ-Ostional-Boat-Route.jpg"
-         alt="Boat Route from San Juanillo to Ostional">
-  </a>
-  <p class="writing-art-caption">
-    A LIGHTBOX EXAMPLE for.
-  </p>
-</div>
--->
 
 {% include chapter-nav.html %}
