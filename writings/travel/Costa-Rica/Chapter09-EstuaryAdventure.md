@@ -74,7 +74,7 @@ We were a little anxious about getting back to the estuary and crossing before t
 </div>
 
 <p>
-When we reached the estuary, we were happy to find it more accommodating than before. It was a couple of hours past low tide. We were surprised that the water was lower and much calmer than when we had first crossed it. Lesson to self that, at least for the estuary, low tide doesn’t necessarily mean the calmest waters. We traversed it easily and walked the jungle path back to Casa Tica. In the end, we had a nice, nearly six-mile walk. We learned more about how to time this tricky trek. We spent the afternoon relaxing in the hammock, watching the Easter Sunday traffic and reflecting on the tide pools and estuary adventure. Another good day in Costa Rica. Pura Vida.
+When we reached the estuary, we were happy to find it more accommodating than before. It was a couple of hours past low tide. We were surprised that the water was lower and much calmer than when we had first crossed it. Lesson to self that, at least for the estuary, low tide doesn’t necessarily mean the calmest waters. We traversed it easily and walked the jungle path back to Casa Tica. In the end, we had a nice, nearly six-mile walk, and we learned more about how to time this tricky trek. We spent the afternoon relaxing in the hammocks, watching the Easter Sunday traffic, and reflecting on the tide pools and estuary adventure. Another good day in Costa Rica. Pura Vida.
 </p>
 
 
