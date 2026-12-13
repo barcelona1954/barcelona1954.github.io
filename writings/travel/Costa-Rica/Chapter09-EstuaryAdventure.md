@@ -43,7 +43,7 @@ After crossing to the north side of the estuary, we enjoyed a leisurely walk up 
        alt="Alan walking to Playa Junquillal">
 
   <p class="writing-art-caption">
-    Walking to Playa Junquillal. 
+    Walking to Playa Junquillal
   </p>
 </div>
 

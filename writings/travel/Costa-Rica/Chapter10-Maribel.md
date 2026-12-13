@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Estuary Adventure
+title: Maribel and the Busy Bee Bakery
 ---
 
 <div class="poem-card">
@@ -15,7 +15,7 @@ If I ever write a book that I want to market to the wine-drinking book club set,
 Our Clara Vista liaison and new friend, Claire, is a dynamic, bright, multilingual 24-year-old from France who is focusing her efforts in Venado on business development. One of her business development efforts is to promote a local bakery called Maribel’s Pastelería.
 </p>
 <p>
-Claire had mentioned the bakery, and I’d conjured up a little European-style cafe with rich coffee, fruity pastries, and outdoor seating. And after Julie and I looked up the menu for Maribel’s--sweet breads, donuts, breads, cinnamon rolls, empanadas filled with sweets or with meat, pizza, cheesecakes, and more breads<em>I was pretty sure I would never eat anywhere else in Venado and that by the time we were to depart for home I would personally exceed the airline weight limit permitted to board a flight. 
+Claire had mentioned the bakery, and I’d conjured up a little European-style cafe with rich coffee, fruity pastries, and outdoor seating. And after Julie and I looked up the menu for Maribel’s<em>sweet breads, donuts, breads, cinnamon rolls, empanadas filled with sweets or with meat, pizza, cheesecakes, and more breads &mdash; I was pretty sure I would never eat anywhere else in Venado and that by the time we were to depart for home I would personally exceed the airline weight limit permitted to board a flight. 
 </p>
 <p>
 So, vamos! We headed down the dusty street toward the pueblo center to find this pastelería for a pastry and a coffee. After a ten-minute walk around the perimeter of the pueblo center, we couldn’t find anything that looked like a bakery or coffee shop. Circling back to the Clara Vista El Centro Comunitario bbuilding, we found Claire, who told us that Maribel runs her business out of her home a few kilometers away and that we would have to go there by car to enjoy her goods. Claire must have seen the disappointment on my face (the look of sadness one expresses at the thought of an unrequited cinnamon-roll experience) and offered to show us how to get to Maribel’s.
@@ -25,9 +25,11 @@ A couple days later, we picked up Claire from at the Clara Vista building  and b
 <p>
 Seeing the handful of homes sprinkled along the wooded countryside, it was hard for me not to impose my first-world suburban sensibilities on the housing. If you plopped virtually any rural house along this route into a neighborhood in the US, it would fit like a pair of mud-stained overalls in a tuxedo store. The houses  typically have corrugated tin roofs, Most are open aired, with walls on each side that leave a small gap near the roof to let the heat try to escape. The floor might be hard-packed dirt. You’ll almost certainly see chickens in the yard, and often pigs mucking around, plexiglas strips about the yard, and maybe a handful of old lawn chairs outside the house or on the porch. Whatever preconceptions the outer appearance of the housing may invoke, the people are clean, comfortable, and happy. 
 </p>
+<!-- 
 <p>
 PICTURE OF RURAL HOUSING? 
 </p>
+-->
 <p>
 We pulled into a gated dirt drive to Maribel’s house. It was like the others, except adjacent to the house was another open-air building. The bakery! As we got out of the car and walked towards it, I noticed power cords threaded through the trees from the house to the bakery. As we came around the side of it, we saw a large, covered concrete patio with an open air pasteleria in full operation. Along the back wall was a 6-foot-wide industrial strength oven. Semicircling the oven were stations for cleaning, sealing packages, kneading and rolling dough, and icing. Maribel, gap-toothed, a winning smile, and wearing a red scarf wrapped around her head, was calling out directions like a trader on a stock exchange floor to the several other women at the various stations.
 </p>
@@ -36,7 +38,7 @@ We pulled into a gated dirt drive to Maribel’s house. It was like the others, 
        alt="The Busy Bee Bakery">
 
   <p class="writing-art-caption">
-    The Busy Bee Bakery. 
+    The Busy Bee Bakery
   </p>
 </div>
 
@@ -48,7 +50,7 @@ Claire introduced us, and Maribel welcomed us in rapid-fire Spanish that Julie a
        alt="Maribel frosting donuts">
 
   <p class="writing-art-caption">
-    Maribel frosting donuts. 
+    Maribel frosting donuts
   </p>
 </div>
 <p>
