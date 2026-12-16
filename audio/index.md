@@ -87,9 +87,9 @@ Contact: pretzelvision@gmail.com
 <img src="/images/audio/covers/300x300happyxmas.jpg" alt="Happy Xmas (War is Over)">
 
   <div class="recording-card-text">
-    <h3 id="happyxmas">Happy Xmas (War is Over</h3>
+    <h3 id="happyxmas">Happy Xmas (War is Over)</h3>
     <p>Cover of Lennon/Ono classic. This one features the Shrouded In Gingham Choir.</p>
-    <a class="primary-button"    href="Singles/Happy-Xmas.mp3"    target="_blank" rel="noopener"> Listen to Happy Xmas (War is Over </a>
+    <a class="primary-button"    href="Singles/Happy-Xmas.mp3"    target="_blank" rel="noopener"> Listen to Happy Xmas (War is Over) </a>
   </div>
 </div>
 
