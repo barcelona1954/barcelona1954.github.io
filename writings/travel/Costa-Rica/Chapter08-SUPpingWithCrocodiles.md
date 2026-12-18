@@ -45,6 +45,7 @@ Would you or would you not do something that you would like to do (that is, some
 <p>
 As usual, my friends came through:
 </p>
+<ul>
 <li>
 One suggested waiting a month or two so we could live long enough to enjoy some of our Costa Rica experience. 
 </li>
@@ -56,7 +57,7 @@ And finally, maybe the most thought-provoking response, someone asked if it woul
 </li>
 </ul>
 <p>
-With that, we came to the decision that there are definitely croc-free places in the world where we can paddleboard, and maybe we should just wait for that opportunity.  I apologized to our instructor and canceled our lesson. I felt slightly cowardly, but perfectly comfortable with our decision.   
+With that, we came to the decision that there are definitely croc-free places in the world where we can paddleboard, and maybe we should just wait for that opportunity.  I apologized to our instructor and canceled our lesson. Although I felt slightly cowardly, I was in the end perfectly comfortable with our decision.   
 </p>  
 
 
