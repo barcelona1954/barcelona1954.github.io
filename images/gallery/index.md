@@ -44,7 +44,7 @@ Some individual drawings in my gallery also link directly to their available pri
   <div class="gallery-actions">
     <a href="/images/ink-drawings/full/2026/2026-Drawings-053.jpg">View full</a>
     <span class="gallery-sep">·</span>
-    <a href="2026-Drawings -053.jpg	HappyXmas (band art)	https://fineartamerica.com/featured/corpse-revivers-holiday-scene-alan-mcclellan.html?newartwork=true" 
+    <a href="https://fineartamerica.com/featured/corpse-revivers-holiday-scene-alan-mcclellan.html?newartwork=true" 
    target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
