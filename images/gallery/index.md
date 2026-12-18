@@ -21,6 +21,64 @@ Some individual drawings in my gallery also link directly to their available pri
 ## 2026 - New Work
 <section class="gallery-grid">
 
+<!-- Before/After 30 -->
+<div class="gallery-item">
+  <a href="/images/ink-drawings/full/2026/2026-Drawings-030.jpg">
+    <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-030.jpg" alt="30 - Before/After">
+  </a>
+  <div class="gallery-caption">030 – Before/After</div>
+  <div class="gallery-actions">
+    <a href="/images/ink-drawings/full/2026/2026-Drawings-030.jpg">View full</a>
+    <span class="gallery-sep">·</span>
+    <a href="https://fineartamerica.com/featured/intertwined-geometric-structures-alan-mcclellan.html?newartwork=true" 
+   target="_blank" rel="noopener">Prints</a>
+  </div>
+</div>
+
+<!-- Happy Xmas 53 -->
+<div class="gallery-item">
+  <a href="/images/ink-drawings/full/2026/2026-Drawings-053.jpg">
+    <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-053.jpg" alt="53 - Happy Xmas">
+  </a>
+  <div class="gallery-caption">53 – Happy Xmas (War is Over)</div>
+  <div class="gallery-actions">
+    <a href="/images/ink-drawings/full/2026/2026-Drawings-053.jpg">View full</a>
+    <span class="gallery-sep">·</span>
+    <a href="2026-Drawings -053.jpg	HappyXmas (band art)	https://fineartamerica.com/featured/corpse-revivers-holiday-scene-alan-mcclellan.html?newartwork=true" 
+   target="_blank" rel="noopener">Prints</a>
+  </div>
+</div>
+
+<!-- Oblong 28 -->
+<div class="gallery-item">
+  <a href="/images/ink-drawings/full/2026/2026-Drawings-028.jpg">
+    <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-028.jpg" alt="28 - Oblong">
+  </a>
+  <div class="gallery-caption">028 – Oblong</div>
+  <div class="gallery-actions">
+    <a href="/images/ink-drawings/full/2026/2026-Drawings-028.jpg">View full</a>
+    <span class="gallery-sep">·</span>
+    <a href="https://fineartamerica.com/featured/colorful-array-of-gourds-and-squash-alan-mcclellan.html?newartwork=true" 
+   target="_blank" rel="noopener">Prints</a>
+  </div>
+</div>
+
+
+<!-- Hobo 26 -->
+<div class="gallery-item">
+  <a href="/images/ink-drawings/full/2026/2026-Drawings-026.jpg">
+    <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-026.jpg" alt="26 - Hobo">
+  </a>
+  <div class="gallery-caption">026 – Hobo</div>
+  <div class="gallery-actions">
+    <a href="/images/ink-drawings/full/2026/2026-Drawings-026.jpg">View full</a>
+    <span class="gallery-sep">·</span>
+    <a href="https://fineartamerica.com/featured/skeleton-rocker-with-red-guitar-alan-mcclellan.html?newartwork=true" 
+   target="_blank" rel="noopener">Prints</a>
+  </div>
+</div>
+
+
 <!-- Hand Crafted 42 -->
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-042.jpg">
