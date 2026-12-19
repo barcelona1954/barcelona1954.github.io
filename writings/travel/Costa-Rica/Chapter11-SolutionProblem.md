@@ -46,10 +46,12 @@ I pecked on my phone to bring up the spreadsheet, then held it out toward Raquel
   <p class="writing-art-caption">
     Carmen, me, and Raquel discussing spreadsheets. 
   </p>
+</div>
 
 <p>
 This is not to say the experiment was a complete failure. I think the exercise of laying out the finances of her business had some value for Raquel, and she did say she’d try to use the spreadsheet. But I wasn’t convinced that my solution to her problem was something she was particularly interested in adopting. I decided not to push it any further. 
 </p>
+
 <p>
 
 With some reflection, I tried to think how else I could be useful to the community. Julie’s English lessons were going well, and I’d been helping her here and there, so I thought maybe I could offer language lessons to interested adults. I chatted with Claire, and she thought this would be a good use of my time and that we’d have some interest. I put out the word that I'd be teaching an English class for adults, prepared my first lesson, and wondered how many people would actually show up. Turns out, I had a full house in the larger meeting room at the Clara Vista building. Apparently, I’d found something I could do in Venado. 
