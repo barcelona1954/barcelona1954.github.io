@@ -48,7 +48,6 @@ I pecked on my phone to bring up the spreadsheet, then held it out toward Raquel
     Carmen, Raquel, and me reviewing the spreadsheet. 
   </p>
 
-</p>
 <p>
 
 This is not to say the experiment was a complete failure. I think the exercise of laying out the finances of her business had some value for Raquel, and she did say she’d try to use the spreadsheet. But I wasn’t convinced that my solution to her problem was something she was particularly interested in adopting. I decided not to push it any further. 
