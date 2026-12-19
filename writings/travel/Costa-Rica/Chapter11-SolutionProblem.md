@@ -39,17 +39,15 @@ I arranged a meeting in the modest Clara Vista Centro Communitario building. The
 
 I pecked on my phone to bring up the spreadsheet, then held it out toward Raquel and Carmen like I were handing them a trophy I’d won in a software competition. They hunched towards the phone to see what they could see. I reached around to point out different fields, the dropdown menus (which I thought were quite clever), how it calculated the difference between the money Raquel got paid, the amount she needed to pay back to Clara Vista, and how much was her profit. They asked how to get to it on their own phones. I explained how it was a shared document. They squinted, trying to see what I was doing. As we wrapped up, I tried to be encouraging and supportive, and Raquel said she’d try to use it, but honestly, I had the distinct impression she was thinking to herself, I’m never going to use that thing. 
 </p>
-<p>
+
 <div class="writing-art">
   <img src="/images/photos/ClaraVistaCentro-CarmenRaquel.jpg"
        alt="(left to right), Carmen, me, and Raquel discussing spreadsheets">
-
   <p class="writing-art-caption">
-    Carmen, Raquel, and me reviewing the spreadsheet. 
+    Carmen, me, and Raquel discussing spreadsheets. 
   </p>
 
 <p>
-
 This is not to say the experiment was a complete failure. I think the exercise of laying out the finances of her business had some value for Raquel, and she did say she’d try to use the spreadsheet. But I wasn’t convinced that my solution to her problem was something she was particularly interested in adopting. I decided not to push it any further. 
 </p>
 <p>
