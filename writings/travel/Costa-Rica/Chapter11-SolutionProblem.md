@@ -31,13 +31,20 @@ I talked to Claire about Raquel’s business, and she noted that many of the peo
 
 After several iterations with Claire on the basic material and use of the spreadsheet, I set up a review with Raquel and Carmen, a young local woman who received a stipend from Clara Vista to help manage the buildings and coordinate local activities. (As Clara Vista’s local representative, Carmen would be in a position to help Raquel use the spreadsheet.) 
 </p>
-<p>
 
-I arranged a meeting in the modest Clara Vista Centro Communitario building. The building had one large meeting area with a small kitchenette and sink, a storage room, and a small but lusciously air conditioned meeting room. In the smaller, cooler meeting room, Carmen and Raquel huddled around me while I tried to explain how you could use a spreadsheet (hoja de cálculo) and how we wanted to apply it to Raquel’s business and loan management. Unfortunately, I didn’t have access to a projector or way to cast my lesson. I brought along my small Chromebook to reference, but we were mostly stuck handing my phone around to share. Furthermore, explaining a spreadsheet required a level of Spanish proficiency that was somewhat beyond me. Between my Spanish and their unfamiliarity with spreadsheets, we had our work cut out for us. 
+<div class="writing-art">
+  <img src="/images/photos/ClaraVistaCentro-Me.jpg"
+       alt="Me in front of Clara Vista building">
+  <p class="writing-art-caption">
+    Waiting for a meeting in front of the Clara Vista Centro Communitario. 
+  </p>
+</div>
+<p>
+I arranged a meeting in the modest Clara Vista Centro Communitario building. The building had one large meeting area with a small kitchenette, fridge, and sink, a storage room, and a small but lusciously air conditioned meeting room. In the smaller, cooler meeting room, Carmen and Raquel huddled around me while I tried to explain how you could use a spreadsheet (hoja de cálculo) and how we wanted to apply it to Raquel’s business and loan management. Unfortunately, I didn’t have access to a projector or way to cast my lesson. I brought along my small Chromebook to reference, but we were mostly stuck handing my phone around to share. Furthermore, explaining a spreadsheet required a level of Spanish proficiency that was somewhat beyond me. Between my Spanish and their unfamiliarity with spreadsheets, we had our work cut out for us. 
 </p>
 <p>
 
-I pecked on my phone to bring up the spreadsheet, then held it out toward Raquel and Carmen like I were handing them a trophy I’d won in a software competition. They hunched towards the phone to see what they could see. I reached around to point out different fields, the dropdown menus (which I thought were quite clever), how it calculated the difference between the money Raquel got paid, the amount she needed to pay back to Clara Vista, and how much was her profit. They asked how to get to it on their own phones. I explained how it was a shared document. They squinted, trying to see what I was doing. As we wrapped up, I tried to be encouraging and supportive, and Raquel said she’d try to use it, but honestly, I had the distinct impression she was thinking to herself, I’m never going to use that thing. 
+I pecked on my phone to bring up the spreadsheet, then held it out toward Raquel and Carmen as if I were handing them a trophy I’d won in a software competition. They hunched towards the phone to see what they could see. I reached around to point out different fields, the dropdown menus (which I thought were quite clever), how it calculated the difference between the money Raquel got paid, the amount she needed to pay back to Clara Vista, and how much was her profit. They asked how to get to it on their own phones. I explained how it was a shared document. They squinted, trying to see what I was doing. As we wrapped up, I tried to be encouraging and supportive, and Raquel said she’d try to use it, but honestly, I had the distinct impression she was thinking to herself, I’m never going to use that thing. 
 </p>
 
 <div class="writing-art">
