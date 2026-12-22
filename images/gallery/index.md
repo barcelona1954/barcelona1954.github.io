@@ -481,7 +481,6 @@ COMMENT HERE WHEN GOING LIVE Gift 001 END COMMENT WHEN GOING LIVE
     <a href="https://fineartamerica.com/featured/futuristic-capsule-travel-alan-mcclellan.html" target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
-</section>
 
 <!-- 2025 -->
 
