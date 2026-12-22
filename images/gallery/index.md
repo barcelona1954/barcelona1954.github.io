@@ -17,11 +17,13 @@ If you're interested in prints or other formats (perhaps a shower curtain or thr
    target="_blank" rel="noopener noreferrer">browse my collections on Fine Art America</a>
 Some individual drawings in my gallery also link directly to their available print options.
 </p>
+
+<!--
 ## 2027 - New Work
 
 <section class="gallery-grid">
 
-<!-- Gift 001 -->
+COMMENT HERE WHEN GOING LIVE Gift 001 END COMMENT WHEN GOING LIVE
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2027/2027-Drawings-001.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2027/2027-Drawings-thumb-001.jpg" alt="001 – Gift">
@@ -36,6 +38,8 @@ Some individual drawings in my gallery also link directly to their available pri
 </div>
 
 </section>
+-->
+
 <hr class="gallery-divider">
 
 <h3 class="gallery-section-label">Earlier Work</h3>
