@@ -17,10 +17,32 @@ If you're interested in prints or other formats (perhaps a shower curtain or thr
    target="_blank" rel="noopener noreferrer">browse my collections on Fine Art America</a>
 Some individual drawings in my gallery also link directly to their available print options.
 </p>
+## 2027 - New Work
 
-## 2026 - New Work
 <section class="gallery-grid">
 
+<!-- Gift 001 -->
+<div class="gallery-item">
+  <a href="/images/ink-drawings/full/2027/2027-Drawings-001.jpg">
+    <img loading="lazy" src="/images/ink-drawings/thumbnails/2027/2027-Drawings-thumb-001.jpg" alt="001 – Gift">
+  </a>
+  <div class="gallery-caption">001 – Gift</div>
+  <div class="gallery-actions">
+    <a href="/images/ink-drawings/full/2027/2027-Drawings-001.jpg">View full</a>
+     <span class="gallery-sep">·</span>
+    <a href="https://fineartamerica.com/featured/couple-sitting-on-a-bench-alan-mcclellan.html?newartwork=true" 
+   target="_blank" rel="noopener">Prints</a>
+  </div>
+</div>
+
+</section>
+<hr class="gallery-divider">
+
+<h3 class="gallery-section-label">Earlier Work</h3>
+
+<section class="gallery-grid">
+
+<!-- 2026 -->
 <!-- Before/After 30 -->
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-030.jpg">
@@ -459,12 +481,6 @@ Some individual drawings in my gallery also link directly to their available pri
 
 <!-- 2025 -->
 
-<hr class="gallery-divider">
-
-<h3 class="gallery-section-label">Earlier Work</h3>
-
-
-<section class="gallery-grid">
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2025/2025-Drawings-007.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2025/2025-Drawings-007-thumb.jpg" alt="007 – Hunter">
