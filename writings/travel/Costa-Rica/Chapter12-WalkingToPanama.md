@@ -54,7 +54,7 @@ In the following weeks, we got to know another family of Americans who owned a h
 In one of our conversations in the plaza, Timoteo recounted an experience strikingly similar to the one we’d had. He had stopped to help a woman along the road. He had given her a fairly substantial sum of money. But he had subsequently discovered that she was staying at a rather expensive hotel with a handful of others. And he’d heard talk that they were part of a team of poor Nicaraguan grifters. 
 </p>
 <p>
-That conversation with Timoteo left me thinking that maybe we’d been taken advantage of. While I hadn’t actually given her any money, I’d invested more than a little emotional energy in our encounter with the woman and child walking to Panama. Now, with this new information, I wondered if their story had been a farce and that I’d been hustled. This thought lingered in the back of my mind for some time. 
+That conversation with Timoteo left me thinking that maybe we’d been taken advantage of. While I hadn’t actually given her any money, I’d invested more than a little emotional energy in our encounter with the woman and child walking to Panama. Now, with this new information, I wondered more seriously if their story had been a farce and that I’d been hustled. This thought lingered in the back of my mind for some time. 
 </p>
 
 <p style="text-align: center; letter-spacing: 0.5em; margin: 2em 0;">
@@ -62,7 +62,7 @@ That conversation with Timoteo left me thinking that maybe we’d been taken adv
 </p>
 
 <p>
-By this time in our stay in Venado, we’d hit our stride with our classes and our own flow in pace of local life. It was the rainy season, and we'd experienced a spate of daily showers, so when we woke one morning to a bright sunny day, we decided to spend a couple hours at Playa Cangrejo (crab), a secluded beach that we’d discovered near San Juanillo.
+By this time in our stay in Venado, we’d hit our stride with our classes and our own rhythm in pace of local life. It was the rainy season, and we'd experienced a spate of daily showers, so when we woke one morning to a bright sunny day, we decided to spend a couple hours at Playa Cangrejo (crab), a secluded beach that we’d discovered near San Juanillo.
 </p>
 <p>
 We relaxed next to the aqua blue water and watched little hermit crabs scurry over one another seeking new shells. After a couple hours, we headed back to Venado in order to participate in the Clara Vista semiannual workshops that were in progress. On our 30-minute drive, we happily enjoyed the recent road grading that had smoothed over the potholes that had previously peppered the road like small craters. As we were coming over the last hill and heading into Venado we noticed people gathered on both sides of the road. On the one side, there were workers huddled together talking. And a little further ahead, on our side of the road, some hitchhikers. I instinctively slowed for the hitchhikers, but realized that we were only going another 100 yards and would not really be helpful, so I passed them by. As I did, Julie and I realized at the same moment that these hitchhikers were the mother and daughter pair we had picked up the day we returned from Tamarindo several weeks earlier. The pair from Nicaragua that was walking to Panama. A day that left me so uneasy and introspective.
@@ -74,10 +74,10 @@ The mother was at first carrying the child. Thinking we were stopping to give he
 Julie and I looked at each other, both trying to mentally piece together some kind of story that would connect the dots from the time we left them several weeks ago in front of the Venado soccer field. They were on their way to San Juanillo and looking for assistance from someone who could presumably help them get to Panama. Now, here they were, hitchhiking in the opposite direction, back towards Venado. 
 </p>
 <p>
-As we returned to Casa Tica, I did not feel the same confusion as I did after our first encounter with these two. I was, however, conflicted.  Slighted. Exploited. I suppose, on reflection, that says more about me than about them, as I really do not know what had happened in their lives since we had last seen them. But I was full of questions. Had they found  help in San Juanillo? Were they walking back from Panama? Was there any truth to her story about walking to Panama in the first place? Was she just a grifter? Or just poor? And what of Timoteo’s experience. Was she just one in a group of grifters? What kind of life is it where a woman hitchhikes with a small child back and forth through this rural section of Costa Rica?
+As we returned to Casa Tica, I did not feel the same confusion as I did after our first encounter with these two. I was, however, conflicted.  Slighted. Exploited. I suppose, on reflection, that says more about me than about them, as I really do not know what had happened in their lives since we had last seen them. But I was full of questions. Had they found  help in San Juanillo? Were they walking back from Panama? Was there any truth to her story about walking to Panama in the first place? Was she just a grifter? Or just poor? And what of Timoteo’s experience? Was she just one in a group of grifters? What kind of life is it where a woman hitchhikes with a small child back and forth through this rural section of Costa Rica?
 </p>
 <p>
-I still had this image in mind of little Abril, caked in dust, walking in her tiny flip-flops along the gravel road. I don’t know the full circumstances that would lead a mother and child to such a life, and I’ll never know the answers to my questions. But, sadly, I felt an erosion of the compassion that filled me the first time we’d met. 
+I still had this image in mind of little Abril, caked in dust, walking in her tiny flip-flops along the gravel road. I don’t know the full circumstances that would lead a mother and child to such a life, and I’ll never know the answers to my questions. But, sadly, I felt an erosion of the compassion that had filled me the first time we’d met. 
 </p>
 
 {% include chapter-nav.html %}
