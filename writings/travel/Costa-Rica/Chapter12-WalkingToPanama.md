@@ -25,7 +25,7 @@ After our errands and lunch, we reconvened with Claire to return to Venado, a 45
 The woman, with crooked teeth and tired, sorrowful eyes, thanked us for stopping. She then shared that she and her daughter were from Nicaragua, Costa Rica’s poorer and more troubled neighbor to the north, and that they had been walking for 3 months. They were on their way, on foot, to Panama to join family there. They were fleeing the poverty of their country and the violence of their government. They hadn’t eaten since yesterday, she told us, and they were on their way to San Juanillo (another 30-minute drive south of Venado) to search for a Señora–a woman who knew some of her family already in Panama -- who she thought could help them on their travels. Three months they’d been walking, she said. 
 </p>
 <p>
-Walking to Panama, I thought to myself. The idea of it was mind-boggling to me. The distance. The heat. The dangers. The insecurities. This poor woman and waif of a child. 
+Walking to Panama, I thought to myself. The idea of it was mind-boggling. The distance. The heat. The dangers. The insecurities. This poor woman and waif of a child. 
 </p>
 <p>
 We continued the short drive into Venado. Claire, always one to charm children, asked the little girl her name. Abril, she said. Claire bubbled at what a pretty name that is and the little girl broke into a smile. Three months they’d been walking, the woman repeated. Could we give her money to help her get a bus to Panama, she asked.
