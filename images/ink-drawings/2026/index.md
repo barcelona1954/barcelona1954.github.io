@@ -201,7 +201,7 @@ prev_url: /images/ink-drawings/
 
 <a href="../full/2026/2026-Drawings-044.jpg" class="gallery-item" aria-label="Open full image: 044 - Spirit">
   <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-044.jpg" alt="044 - Spirit">
-  <div class="gallery-caption">044 - Spirit/div>
+  <div class="gallery-caption">044 - Spirit</div>
 </a>
 
 <a href="../full/2026/2026-Drawings-045.jpg" class="gallery-item" aria-label="Open full image: 045 - Layer">
