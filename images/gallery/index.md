@@ -246,6 +246,7 @@ Gift 001
 </div>
 
 
+<!-->
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-020.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-020.jpg" alt="-20 - Ironic">
@@ -260,6 +261,7 @@ Gift 001
    --> 
   </div>
 </div>
+-->
 
 
 
