@@ -776,7 +776,7 @@ Gift 001
     <!-- Copyrighted 
     <span class="gallery-sep">·</span>
     <a href="https://fineartamerica.com/featured/intricate-metal-knot-study-alan-mcclellan.html" target="_blank" rel="noopener">Prints</a>
-    -->
+
   </div>
 </div>
 -->
