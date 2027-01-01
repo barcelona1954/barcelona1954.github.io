@@ -31,7 +31,7 @@ prev_url: /images/ink-drawings/
 
 <a href="../full/2026/2026-Drawings-005.jpg" class="gallery-item" aria-label="Open full image: 005 - Game">
   <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-005.jpg" alt="005 - Game">
-  <div class="gallery-caption">005</div>
+  <div class="gallery-caption">005 - Game</div>
 </a>
 
 <a href="../full/2026/2026-Drawings-006.jpg" class="gallery-item" aria-label="Open full image: 006 – Hobby">
@@ -149,9 +149,9 @@ prev_url: /images/ink-drawings/
   <div class="gallery-caption">033 – Ink</div>
 </a>
 
-<a href="../full/2026/2026-Drawings-034.jpg" class="gallery-item" aria-label="Open full image: 034">
-  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-034.jpg" alt="034">
-  <div class="gallery-caption">034</div>
+<a href="../full/2026/2026-Drawings-034.jpg" class="gallery-item" aria-label="Open full image: 034 - Self Portrait">
+  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-034.jpg" alt="034 - Self Portrait">
+  <div class="gallery-caption">034 - Self Portrait</div>
 </a>
 
 <a href="../full/2026/2026-Drawings-035.jpg" class="gallery-item" aria-label="Open full image: 035 – Stuck">
@@ -164,14 +164,14 @@ prev_url: /images/ink-drawings/
   <div class="gallery-caption">036 – Gourmet (Macaroni)</div>
 </a>
 
-<a href="../full/2026/2026-Drawings-037.jpg" class="gallery-item" aria-label="Open full image: 037">
-  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-037.jpg" alt="037">
-  <div class="gallery-caption">037</div>
+<a href="../full/2026/2026-Drawings-037.jpg" class="gallery-item" aria-label="Open full image: 037 - Story">
+  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-037.jpg" alt="037 - Story">
+  <div class="gallery-caption">037 - Story</div>
 </a>
 
-<a href="../full/2026/2026-Drawings-038.jpg" class="gallery-item" aria-label="Open full image: 038">
-  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-038.jpg" alt="038">
-  <div class="gallery-caption">038</div>
+<a href="../full/2026/2026-Drawings-038.jpg" class="gallery-item" aria-label="Open full image: 038 - Texture">
+  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-038.jpg" alt="038 - Texture">
+  <div class="gallery-caption">038 - Texture</div>
 </a>
 
 <a href="../full/2026/2026-Drawings-039.jpg" class="gallery-item" aria-label="Open full image: 039 – Pumpkin">
@@ -179,14 +179,14 @@ prev_url: /images/ink-drawings/
   <div class="gallery-caption">039 – Pumpkin</div>
 </a>
 
-<a href="../full/2026/2026-Drawings-040.jpg" class="gallery-item" aria-label="Open full image: 040">
-  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-040.jpg" alt="040">
-  <div class="gallery-caption">040</div>
+<a href="../full/2026/2026-Drawings-040.jpg" class="gallery-item" aria-label="Open full image: 040 - Mood">
+  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-040.jpg" alt="040 - Mood">
+  <div class="gallery-caption">040 - Mood</div>
 </a>
 
-<a href="../full/2026/2026-Drawings-041.jpg" class="gallery-item" aria-label="Open full image: 041">
-  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-041.jpg" alt="041">
-  <div class="gallery-caption">041</div>
+<a href="../full/2026/2026-Drawings-041.jpg" class="gallery-item" aria-label="Open full image: 041 - Honeysuckle">
+  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-041.jpg" alt="041- Honeysuckle">
+  <div class="gallery-caption">041- Honeysuckle</div>
 </a>
 
 <a href="../full/2026/2026-Drawings-042.jpg" class="gallery-item" aria-label="Open full image: 042 – Hand Crafted">
@@ -194,19 +194,19 @@ prev_url: /images/ink-drawings/
   <div class="gallery-caption">042 – Hand Crafted</div>
 </a>
 
-<a href="../full/2026/2026-Drawings-043.jpg" class="gallery-item" aria-label="Open full image: 043">
-  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-043.jpg" alt="043">
-  <div class="gallery-caption">043</div>
+<a href="../full/2026/2026-Drawings-043.jpg" class="gallery-item" aria-label="Open full image: 043 - Relax">
+  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-043.jpg" alt="043 - Relax">
+  <div class="gallery-caption">043 - Relax</div>
 </a>
 
-<a href="../full/2026/2026-Drawings-044.jpg" class="gallery-item" aria-label="Open full image: 044">
-  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-044.jpg" alt="044">
-  <div class="gallery-caption">044</div>
+<a href="../full/2026/2026-Drawings-044.jpg" class="gallery-item" aria-label="Open full image: 044 - Spirit">
+  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-044.jpg" alt="044 - Spirit">
+  <div class="gallery-caption">044 - Spirit/div>
 </a>
 
-<a href="../full/2026/2026-Drawings-045.jpg" class="gallery-item" aria-label="Open full image: 045">
-  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-045.jpg" alt="045">
-  <div class="gallery-caption">045</div>
+<a href="../full/2026/2026-Drawings-045.jpg" class="gallery-item" aria-label="Open full image: 045 - Layer">
+  <img loading="lazy" src="../thumbnails/2026/2026-Drawings-thumb-045.jpg" alt="045 - Layer">
+  <div class="gallery-caption">045 - Layer</div>
 </a>
 
 <a href="../full/2026/2026-Drawings-053.jpg" class="gallery-item" aria-label="Open full image: 053 – Happy Xmas (War is Over)">
