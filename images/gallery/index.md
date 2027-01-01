@@ -195,6 +195,8 @@ Gift 001
 
 <!-- Gourmet 36 -->
 
+<!-- 
+
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-036.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-036.jpg" alt="36 - Gourmet (Macaroni)">
@@ -204,6 +206,8 @@ Gift 001
     <a href="/images/ink-drawings/full/2026/2026-Drawings-036.jpg">View full</a>
   </div>
 </div>
+
+-->
 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-029.jpg">
@@ -291,6 +295,7 @@ Gift 001
 </div>
 -->
 
+<!-- 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-019.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-019.jpg" alt="-19 - Garden">
@@ -303,7 +308,7 @@ Gift 001
    target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
-
+-->
 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-017.jpg">
