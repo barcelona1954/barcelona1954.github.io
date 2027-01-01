@@ -278,6 +278,7 @@ Gift 001
   </div>
 </div>
 
+<!-- 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-027.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-027.jpg" alt="-27 - Temperature">
@@ -290,6 +291,7 @@ Gift 001
    target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
+-->
 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-019.jpg">
@@ -349,7 +351,7 @@ Gift 001
 </div>
 
 
-
+<!-- 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-012.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2026/2026-Drawings-thumb-012.jpg" alt="012 – Noise">
@@ -362,6 +364,8 @@ Gift 001
    target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
+-->
+
 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2026/2026-Drawings-011.jpg">
@@ -647,6 +651,7 @@ Gift 001
   </div>
 </div>
 
+<!-- 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2025/2025-Drawings-042.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2025/2025-Drawings-042-thumb.jpg" alt="042 – Wreath">
@@ -658,6 +663,8 @@ Gift 001
     <a href="https://fineartamerica.com/featured/floral-wreath-on-wooden-surface-alan-mcclellan.html" target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
+-->
+
 
 
 <!-- 2024 -->
@@ -760,6 +767,7 @@ Gift 001
   </div>
 </div>
 
+<!--
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2024/2024-Drawings-015.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2024/2024-Drawings-015-thumb.jpg" alt="015 – Intricate">
@@ -773,7 +781,9 @@ Gift 001
     -->
   </div>
 </div>
+-->
 
+<!--
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2024/2024-Drawings-017.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2024/2024-Drawings-017-thumb.jpg" alt="017 – Vibrant">
@@ -785,6 +795,9 @@ Gift 001
     <a href="https://fineartamerica.com/featured/colorful-band-performance-alan-mcclellan.html" target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
+-->
+
+<!--
 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2024/2024-Drawings-021.jpg">
@@ -797,7 +810,7 @@ Gift 001
     <a href="https://fineartamerica.com/featured/cyclops-with-intricate-details-alan-mcclellan.html" target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
-
+-->
 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2024/2024-Drawings-024.jpg">
@@ -863,6 +876,7 @@ Gift 001
   </div>
 </div>
 
+<!--
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2024/2024-Drawings-038.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2024/2024-Drawings-038-thumb.jpg" alt="038 – Fragment">
@@ -874,6 +888,8 @@ Gift 001
     <a href="https://fineartamerica.com/featured/abstract-guitar-player-in-blue-alan-mcclellan.html" target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
+
+-->
 
 
 <!-- 2023 -->
@@ -956,6 +972,7 @@ Gift 001
   </div>
 </div>
 
+<!-- 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2023/2023-Drawings-021.jpg">
     <img loading="lazy" src="/images/ink-drawings/thumbnails/2023/2023-Drawings-021-thumb.jpg" alt="021 – Bar">
@@ -967,6 +984,9 @@ Gift 001
     <a href="https://fineartamerica.com/featured/hand-playing-guitar-strings-alan-mcclellan.html" target="_blank" rel="noopener">Prints</a>
   </div>
 </div>
+
+-->
+
 
 <div class="gallery-item">
   <a href="/images/ink-drawings/full/2023/2023-Drawings-026.jpg">
