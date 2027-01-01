@@ -9,7 +9,7 @@ title: Our Animal Neighbors
 
   <div class="poem-text">
 <p>
-We live in a tropical forest, so, no surprise, many animals we think of as exotic are commonplace. (On our first day here, we saw a tree full of howler monkeys on a walk to the beach.) And many farm animals share roads, yards, and driveways with the locals. Lucky for our readers, Tico Times staff photographer, Julie McClellan, has suspended her strike for better working conditions (as in, fewer bugs in the house) and has produced a stunning array of photos to highlight the variety of domestic and wild animals we share our space with here. Enjoy.
+We lived in a tropical forest, so, no surprise, many animals we think of as exotic were commonplace. (While walking to the beach on our first day in Venado, we saw a tree full of howler monkeys.) And many farm animals shared roads, yards, and driveways with the locals. Lucky for our readers, <i>Tico Times</i> staff photographer Julie McClellan had suspended her strike for better working conditions (as in, fewer bugs in the house) and produced a stunning array of photos to highlight the variety of domestic and wild animals we shared our space with. Enjoy.
 </p>
 
   
